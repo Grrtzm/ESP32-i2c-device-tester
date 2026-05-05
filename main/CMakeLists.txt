@@ -1,0 +1,28 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "i2c_app.c"
+        "ui_app.c"
+        "buttons.c"
+        "device_registry.c"
+        "devices/device_aht20.c"
+        "devices/device_bmp280.c"
+        "devices/device_gy87.c"
+        "devices/device_scd30.c"
+        "devices/device_sps30.c"
+        "devices/device_ssd1306.c"
+        "devices/device_vl53l1x.c"
+        "devices/device_vl53l7cx.c"
+    INCLUDE_DIRS "." "devices"
+    REQUIRES 
+        lvgl
+        esp_bsp_generic
+        esp_lvgl_port
+        esp_lcd
+        driver
+        freertos
+        esp_timer
+        log
+        vl53l7cx
+        vl53l1x_library
+)

@@ -1,0 +1,6 @@
+dependencies:
+  grrtzm/vl53l1x_library: ^0.3.1
+  # Keep / copy your working TTGO display BSP dependency here if your existing project uses one.
+  lvgl/lvgl: ^9.5.0
+  espressif/esp_lvgl_port: "*"
+  espressif/esp_bsp_generic: ^3.1.0

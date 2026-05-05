@@ -1,0 +1,42 @@
+# ESP-IDF build output
+build/
+build_*/
+sdkconfig.old
+
+# ESP-IDF managed dependencies
+managed_components/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# VS Code / local editor state
+.vscode/
+.history/
+
+# CMake / Ninja local files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+*.ninja
+.ninja_*
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Keep distributed documentation and firmware packages
+!docs/*.pdf
+!firmware/*.zip
